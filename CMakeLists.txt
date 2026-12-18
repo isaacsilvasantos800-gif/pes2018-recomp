@@ -6,7 +6,7 @@ project(pes2017recomp CXX)
 # of one LSE instruction. Every phone since the Snapdragon 845 / Cortex-A75 has it;
 # the app checks /proc/cpuinfo before loading (NativeBridge.kt). Turn off for a
 # build that must run on ARMv8.0 cores.
-option(PES_ARMV82 "Build for ARMv8.2-A (LSE atomics, fp16, dotprod) on Android" ON)
+option(PES_ARMV82 "Build for ARMv8.2-A (LSE atomics, fp16, dotprod) on Android" OFF)
 if(ANDROID AND PES_ARMV82)
     string(APPEND CMAKE_C_FLAGS " -march=armv8.2-a+fp16+dotprod")
     string(APPEND CMAKE_CXX_FLAGS " -march=armv8.2-a+fp16+dotprod")
