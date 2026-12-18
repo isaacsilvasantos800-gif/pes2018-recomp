@@ -32,7 +32,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p pes
-          gh release download v1 --pattern "default.xex" --dir pes
+          gh release download V1 --pattern "default.xex" --dir pes
 
       - name: Build native library (ARMv8-A)
         run: |
